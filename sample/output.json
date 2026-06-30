@@ -1,0 +1,529 @@
+[
+  {
+    "candidate_id": "cand_18em258",
+    "full_name": "Alice Johnson",
+    "emails": [
+      "alice@example.com"
+    ],
+    "phones": [
+      "+14155550100"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/alice-johnson",
+      "portfolio": "https://alicejohnson.dev",
+      "other": []
+    },
+    "headline": "Full-stack engineer & open-source contributor",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "React",
+        "confidence": 0.99,
+        "sources": [
+          "csv:row1",
+          "csv:row4",
+          "github:alice-johnson"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.99,
+        "sources": [
+          "csv:row1",
+          "csv:row4",
+          "github:alice-johnson"
+        ]
+      },
+      {
+        "name": "Node.js",
+        "confidence": 0.8,
+        "sources": [
+          "csv:row1"
+        ]
+      },
+      {
+        "name": "Go",
+        "confidence": 0.7,
+        "sources": [
+          "github:alice-johnson"
+        ]
+      },
+      {
+        "name": "GraphQL",
+        "confidence": 0.7,
+        "sources": [
+          "github:alice-johnson"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.7,
+        "sources": [
+          "github:alice-johnson"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "TechCorp",
+        "title": "Senior Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "overall_confidence": 0.99,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:row1",
+        "method": "best_by_confidence",
+        "value": "Alice Johnson"
+      },
+      {
+        "field": "headline",
+        "source": "github:alice-johnson",
+        "method": "best_by_confidence",
+        "value": "Full-stack engineer & open-source contributor"
+      },
+      {
+        "field": "emails",
+        "source": "csv:row1",
+        "method": "normalized+deduped",
+        "value": "alice@example.com"
+      },
+      {
+        "field": "phones",
+        "source": "csv:row1",
+        "method": "normalized+deduped",
+        "value": "+14155550100"
+      },
+      {
+        "field": "location",
+        "source": "csv:row1",
+        "method": "best_by_confidence",
+        "value": {
+          "city": "San Francisco",
+          "region": "CA",
+          "country": "US"
+        }
+      },
+      {
+        "field": "links.github",
+        "source": "github:alice-johnson",
+        "method": "first_nonempty",
+        "value": "https://github.com/alice-johnson"
+      },
+      {
+        "field": "links.portfolio",
+        "source": "github:alice-johnson",
+        "method": "first_nonempty",
+        "value": "https://alicejohnson.dev"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row1,csv:row4,github:alice-johnson",
+        "method": "canonicalized",
+        "value": "React"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row1,csv:row4,github:alice-johnson",
+        "method": "canonicalized",
+        "value": "TypeScript"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row1",
+        "method": "canonicalized",
+        "value": "Node.js"
+      },
+      {
+        "field": "skills",
+        "source": "github:alice-johnson",
+        "method": "canonicalized",
+        "value": "Go"
+      },
+      {
+        "field": "skills",
+        "source": "github:alice-johnson",
+        "method": "canonicalized",
+        "value": "GraphQL"
+      },
+      {
+        "field": "skills",
+        "source": "github:alice-johnson",
+        "method": "canonicalized",
+        "value": "JavaScript"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_1kt4eh0",
+    "full_name": "Bob Smith",
+    "emails": [
+      "bob.smith@example.com"
+    ],
+    "phones": [
+      "+15555550101"
+    ],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/bobsmith92",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "ML researcher, deep learning enthusiast",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.96,
+        "sources": [
+          "csv:row2",
+          "github:bobsmith92"
+        ]
+      },
+      {
+        "name": "Machine Learning",
+        "confidence": 0.8,
+        "sources": [
+          "csv:row2"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.8,
+        "sources": [
+          "csv:row2"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.7,
+        "sources": [
+          "github:bobsmith92"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.7,
+        "sources": [
+          "github:bobsmith92"
+        ]
+      },
+      {
+        "name": "NLP",
+        "confidence": 0.7,
+        "sources": [
+          "github:bobsmith92"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "DataCo",
+        "title": "Data Scientist",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "overall_confidence": 0.96,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:row2",
+        "method": "best_by_confidence",
+        "value": "Bob Smith"
+      },
+      {
+        "field": "headline",
+        "source": "github:bobsmith92",
+        "method": "best_by_confidence",
+        "value": "ML researcher, deep learning enthusiast"
+      },
+      {
+        "field": "emails",
+        "source": "csv:row2",
+        "method": "normalized+deduped",
+        "value": "bob.smith@example.com"
+      },
+      {
+        "field": "phones",
+        "source": "csv:row2",
+        "method": "normalized+deduped",
+        "value": "+15555550101"
+      },
+      {
+        "field": "location",
+        "source": "csv:row2",
+        "method": "best_by_confidence",
+        "value": {
+          "city": "Austin",
+          "region": "TX",
+          "country": "US"
+        }
+      },
+      {
+        "field": "links.github",
+        "source": "github:bobsmith92",
+        "method": "first_nonempty",
+        "value": "https://github.com/bobsmith92"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row2,github:bobsmith92",
+        "method": "canonicalized",
+        "value": "Python"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row2",
+        "method": "canonicalized",
+        "value": "Machine Learning"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row2",
+        "method": "canonicalized",
+        "value": "SQL"
+      },
+      {
+        "field": "skills",
+        "source": "github:bobsmith92",
+        "method": "canonicalized",
+        "value": "C++"
+      },
+      {
+        "field": "skills",
+        "source": "github:bobsmith92",
+        "method": "canonicalized",
+        "value": "Docker"
+      },
+      {
+        "field": "skills",
+        "source": "github:bobsmith92",
+        "method": "canonicalized",
+        "value": "NLP"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_1vdp7f7",
+    "full_name": "Carol Lee",
+    "emails": [
+      "carol.lee@example.com"
+    ],
+    "phones": [
+      "+15555550102"
+    ],
+    "location": {
+      "city": "New York",
+      "region": "NY",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Product Manager",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Figma",
+        "confidence": 0.8,
+        "sources": [
+          "csv:row3"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.8,
+        "sources": [
+          "csv:row3"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "StartupXYZ",
+        "title": "Product Manager",
+        "start": null,
+        "end": null,
+        "summary": null
+      }
+    ],
+    "education": null,
+    "overall_confidence": 0.88,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv:row3",
+        "method": "best_by_confidence",
+        "value": "Carol Lee"
+      },
+      {
+        "field": "headline",
+        "source": "csv:row3",
+        "method": "best_by_confidence",
+        "value": "Product Manager"
+      },
+      {
+        "field": "emails",
+        "source": "csv:row3",
+        "method": "normalized+deduped",
+        "value": "carol.lee@example.com"
+      },
+      {
+        "field": "phones",
+        "source": "csv:row3",
+        "method": "normalized+deduped",
+        "value": "+15555550102"
+      },
+      {
+        "field": "location",
+        "source": "csv:row3",
+        "method": "best_by_confidence",
+        "value": {
+          "city": "New York",
+          "region": "NY",
+          "country": "US"
+        }
+      },
+      {
+        "field": "skills",
+        "source": "csv:row3",
+        "method": "canonicalized",
+        "value": "Figma"
+      },
+      {
+        "field": "skills",
+        "source": "csv:row3",
+        "method": "canonicalized",
+        "value": "SQL"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_1kafyoq",
+    "full_name": "Dana Prince",
+    "emails": null,
+    "phones": null,
+    "location": {
+      "city": "Berlin",
+      "region": null,
+      "country": "DE"
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/danaprince",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Backend engineer. Distributed systems.",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Go",
+        "confidence": 0.7,
+        "sources": [
+          "github:danaprince"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.7,
+        "sources": [
+          "github:danaprince"
+        ]
+      },
+      {
+        "name": "Rust",
+        "confidence": 0.7,
+        "sources": [
+          "github:danaprince"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.7,
+        "sources": [
+          "github:danaprince"
+        ]
+      }
+    ],
+    "experience": null,
+    "education": null,
+    "overall_confidence": 0.69,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github:danaprince",
+        "method": "best_by_confidence",
+        "value": "Dana Prince"
+      },
+      {
+        "field": "headline",
+        "source": "github:danaprince",
+        "method": "best_by_confidence",
+        "value": "Backend engineer. Distributed systems."
+      },
+      {
+        "field": "location",
+        "source": "github:danaprince",
+        "method": "best_by_confidence",
+        "value": {
+          "city": "Berlin",
+          "region": null,
+          "country": "DE"
+        }
+      },
+      {
+        "field": "links.github",
+        "source": "github:danaprince",
+        "method": "first_nonempty",
+        "value": "https://github.com/danaprince"
+      },
+      {
+        "field": "skills",
+        "source": "github:danaprince",
+        "method": "canonicalized",
+        "value": "Go"
+      },
+      {
+        "field": "skills",
+        "source": "github:danaprince",
+        "method": "canonicalized",
+        "value": "Kubernetes"
+      },
+      {
+        "field": "skills",
+        "source": "github:danaprince",
+        "method": "canonicalized",
+        "value": "Rust"
+      },
+      {
+        "field": "skills",
+        "source": "github:danaprince",
+        "method": "canonicalized",
+        "value": "SQL"
+      }
+    ]
+  }
+]

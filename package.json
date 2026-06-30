@@ -1,0 +1,28 @@
+{
+  "name": "eightfold-candidate-transformer",
+  "version": "1.0.0",
+  "description": "Multi-source candidate data transformer: messy inputs -> one canonical, provenance-tracked, confidence-scored profile.",
+  "license": "MIT",
+  "bin": {
+    "transform": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "transform": "ts-node src/cli.ts transform",
+    "demo": "ts-node src/cli.ts transform --csv sample/recruiter.csv --github sample/github_profiles.json --config sample/default.json --output sample/output.default.json && ts-node src/cli.ts transform --csv sample/recruiter.csv --github sample/github_profiles.json --config sample/custom.json --output sample/output.custom.json",
+    "test": "jest"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.14.0",
+    "@types/yargs": "^17.0.32",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

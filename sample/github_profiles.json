@@ -1,0 +1,38 @@
+[
+  {
+    "username": "alice-johnson",
+    "name": "Alice Johnson",
+    "bio": "Full-stack engineer & open-source contributor",
+    "company": "@TechCorp",
+    "location": "San Francisco, CA",
+    "blog": "alicejohnson.dev",
+    "html_url": "https://github.com/alice-johnson",
+    "email": null,
+    "languages": ["TypeScript", "JavaScript", "Go"],
+    "topics": ["react", "graphql"]
+  },
+  {
+    "username": "bobsmith92",
+    "name": "Bob Smith",
+    "bio": "ML researcher, deep learning enthusiast",
+    "company": "DataCo",
+    "location": "Austin, Texas",
+    "html_url": "https://github.com/bobsmith92",
+    "email": "bob.smith@example.com",
+    "languages": ["Python", "C++"],
+    "topics": ["nlp", "docker"]
+  },
+  {
+    "username": "danaprince",
+    "name": "Dana Prince",
+    "bio": "Backend engineer. Distributed systems.",
+    "location": "Berlin, Germany",
+    "html_url": "https://github.com/danaprince",
+    "languages": ["Rust", "Go", "SQL"],
+    "topics": ["kubernetes"]
+  },
+  {
+    "name": "Malformed Entry (no username)",
+    "bio": "This record is intentionally missing a username and is skipped gracefully."
+  }
+]

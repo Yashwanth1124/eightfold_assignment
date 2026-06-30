@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+# Generated demo outputs are committed intentionally (sample/output.*.json),
+# but ad-hoc outputs at repo root are not.
+/output*.json

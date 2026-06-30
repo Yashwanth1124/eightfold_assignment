@@ -1,0 +1,53 @@
+[
+  {
+    "name": "Alice Johnson",
+    "primary_email": "alice@example.com",
+    "primary_phone": "+14155550100",
+    "github": "https://github.com/alice-johnson",
+    "city": "San Francisco",
+    "top_skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Go",
+      "GraphQL",
+      "JavaScript"
+    ]
+  },
+  {
+    "name": "Bob Smith",
+    "primary_email": "bob.smith@example.com",
+    "primary_phone": "+15555550101",
+    "github": "https://github.com/bobsmith92",
+    "city": "Austin",
+    "top_skills": [
+      "Python",
+      "Machine Learning",
+      "SQL",
+      "C++",
+      "Docker",
+      "NLP"
+    ]
+  },
+  {
+    "name": "Carol Lee",
+    "primary_email": "carol.lee@example.com",
+    "primary_phone": "+15555550102",
+    "city": "New York",
+    "top_skills": [
+      "Figma",
+      "SQL"
+    ]
+  },
+  {
+    "name": "Dana Prince",
+    "github": "https://github.com/danaprince",
+    "city": "Berlin",
+    "top_skills": [
+      "Go",
+      "Kubernetes",
+      "Rust",
+      "SQL"
+    ]
+  }
+]

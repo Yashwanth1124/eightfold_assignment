@@ -1,0 +1,6 @@
+name,email,phone,current_company,title,skills,location
+Alice Johnson,alice@example.com,415-555-0100,TechCorp,Senior Software Engineer,"React, Node.js, TypeScript","San Francisco, CA, USA"
+Bob Smith,bob.smith@example.com,(555) 555-0101,DataCo,Data Scientist,"Python, Machine Learning, SQL","Austin, TX"
+Carol Lee,carol.lee@example.com,555.555.0102,StartupXYZ,Product Manager,"Figma, SQL","New York, NY"
+Alice Johnson,ALICE@example.com,(415) 555.0100,TechCorp,Senior Software Engineer,"react.js, ts","San Francisco, California"
+,,,,,,
